@@ -37,10 +37,6 @@ jobs:
         href: "https://www.instagram.com/reel/DdjdRjsiVV7/"
         image: "asus.jpg"
 
-      - title: ASUS ExpertBook Ultra -The Flagship of the Industry
-        description: Event Highlights -Collaborated on cinematography
-        href: "https://www.facebook.com/reel/1473665234582133"
-        image: "asus.jpg"
 
       - title: Roman Sacrifice -NIDRA (Official Music Video)
         description: Music Video (87k views)
@@ -66,6 +62,11 @@ jobs:
         description: Reel (197k views)
         href: "https://www.instagram.com/reel/Df99gjYqJLS/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
         image: "khaosan.jpg"
+        
+      - title: ASUS ExpertBook Ultra -The Flagship of the Industry
+        description: Event Highlights -Collaborated on cinematography
+        href: "https://www.facebook.com/reel/1473665234582133"
+        image: "asus2.jpg"
 
       - title: নর্থ সাউথ ইউনিভার্সিটিতে বাংলা নববর্ষ ১৪৩৩ উদযাপন
         description: Public Relations Office (NSU Digital Page -157k views)

@@ -10,16 +10,17 @@ jobs:
     period: "2025 - Present"
     description: >
       Snapshot Production and Snapshot Stories are professional photography and cinematography brands specializing in corporate shoots, fashion, branding, weddings, concerts, and events. As the Founder, Head of Operations and Project Manager, I lead creative direction, manage client projects, and provide direction to teams to ensure smooth production workflows. I deliver high-quality visual storytelling for brands and individuals, making sure every project captures unique stories with professional standards.
+
     projects:
-      - title: Photography Portfolio 
+      - title: Photography Portfolio
         description: Click here to visit Behance Profile
         href: "https://www.behance.net/tamzidnavid"
         image: "Behance.JPG"
 
-      - title: BUETin Entrepreneurs Network 
-        description: Official Logo Animation 
+      - title: BUETin Entrepreneurs Network
+        description: Official Logo Animation
         href: "https://youtu.be/b2EhI_EDMbQ"
-        image: 
+        image: ""
 
       - title: Rafsan Sabab -Getting nostalgic on a “Marvel” ous show
         description: Reels -Diverse creative work (1.2M+ views across social media)
@@ -31,27 +32,27 @@ jobs:
         href: "https://www.facebook.com/reel/3025066621158619"
         image: "rafsan.jpg"
 
-      - title: Sneakypick  
-        description: Marketing Projects 
+      - title: Sneakypick
+        description: Marketing Projects
         href: "https://www.instagram.com/reel/DgaZwaDBXoh/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
         image: ""
-      
-      - title: Nafis Rafsan -Tried destroying this laptop all day 
-        description:  Reels -Social Media (4.6M+ views across social media) 
+
+      - title: Nafis Rafsan -Tried destroying this laptop all day
+        description: Reels -Social Media (4.6M+ views across social media)
         href: "https://www.instagram.com/reel/DdjdRjsiVV7/"
         image: "nafis.jpg"
 
-      - title: ASUS ExpertBook Ultra -The Flagship of the Industry 
-        description:  Event Highlights -Collaborated on cinematography 
+      - title: ASUS ExpertBook Ultra -The Flagship of the Industry
+        description: Event Highlights -Collaborated on cinematography
         href: "https://www.facebook.com/reel/1473665234582133"
         image: "asus.jpg"
-        
+
       - title: Roman Sacrifice -NIDRA (Official Music Video)
         description: Music Video (87k views)
         href: "https://www.youtube.com/watch?v=rl2RBzhgSsc"
-        image: 
+        image: ""
 
-          - title: Takumi Japanese Restaurant -Kikkoman Bangladesh
+      - title: Takumi Japanese Restaurant -Kikkoman Bangladesh
         description: Reel (60k views)
         href: "https://www.instagram.com/reel/DgP2HjlgUS_/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
         image: ""
@@ -66,12 +67,12 @@ jobs:
         href: "https://www.facebook.com/reel/1260683589466235"
         image: "ss.JPG"
 
-      - title: Kikkoman Bangladesh 
+      - title: Kikkoman Bangladesh
         description: Marketing Projects (2.1M+ project views)
         href: "https://www.instagram.com/reel/DcwA4pFKOQD/"
         image: "rees.jpg"
 
-      - title: Abroadly Consulting Group 
+      - title: Abroadly Consulting Group
         description: Motion Graphics content
         href: "https://youtube.com/shorts/M2ZDSqnGw4s?si=g3KU43HgReLcqa_r"
         image: "samia2.jpg"
@@ -90,7 +91,6 @@ jobs:
         description: Full Project -Dhaka Stadium Run 2025
         href: "https://www.facebook.com/reel/876722401486961"
         image: "Coastal.jpg"
-        
 
       - title: P2A ক্যাডার্স সংবর্ধনা ২০২৬!
         description: Event Highlights -P2A
@@ -100,12 +100,12 @@ jobs:
       - title: বুদ্ধিমত্তার দুই জগৎ | TNM201 Documentary Fall 2025
         description: MCJ Project
         href: "https://youtu.be/BWlUDZP94Pc"
-        image: 
+        image: ""
 
       - title: Rono - LISANO
         description: Music Video
         href: "https://www.youtube.com/watch?v=iv0W4xnV1qI&list=RDiv0W4xnV1qI&start_radio=1"
-        image: 
+        image: ""
 
   - title: NSU ACM Student Chapter
     company: Founding Coordinator & Sub-Executive
@@ -117,7 +117,7 @@ jobs:
       sponsorship materials, and press releases to enhance the chapter's visibility. I progressed from probationary
       member to leadership roles, and developed strong leadership, teamwork, and communication skills within a
       dynamic student community.
-    
+
   - title: English Olympiad
     company: Organizer & Campus Ambassador
     period: "2023 - 2025"
@@ -126,7 +126,7 @@ jobs:
       success of the English Olympiad. Through effective coordination and event organization, I
       contributed to its overall success and positive impact on campus. Additionally, I organized the event and
       served as an adjudicator for the final round of Season 3.
-    
+
   - title: National STEAM Olympiad
     company: Campus Ambassador
     period: "2023 - 2025"
@@ -136,4 +136,3 @@ jobs:
       mathematics. I effectively communicated program details, engaged students, and helped facilitate a
       meaningful educational experience for participants. It was a great success for me, and I was honored to be
       selected as one of the top 30 ambassadors among 1,300 others nationwide.
-    

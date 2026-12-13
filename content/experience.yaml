@@ -32,11 +32,6 @@ jobs:
         href: "https://www.facebook.com/reel/3025066621158619"
         image: "rafsan.jpg"
 
-      - title: Sneakypick
-        description: Marketing Projects
-        href: "https://www.instagram.com/reel/DgaZwaDBXoh/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
-        image: ""
-
       - title: Nafis Rafsan -Tried destroying this laptop all day
         description: Reels -Social Media (4.6M+ views across social media)
         href: "https://www.instagram.com/reel/DdjdRjsiVV7/"
@@ -50,6 +45,11 @@ jobs:
       - title: Roman Sacrifice -NIDRA (Official Music Video)
         description: Music Video (87k views)
         href: "https://www.youtube.com/watch?v=rl2RBzhgSsc"
+        image: ""
+        
+      - title: Sneakypick
+        description: Marketing Projects
+        href: "https://www.instagram.com/reel/DgaZwaDBXoh/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
         image: ""
         
       - title: RANGSX

@@ -50,12 +50,12 @@ jobs:
       - title: Sneakypick
         description: Marketing Projects
         href: "https://www.instagram.com/reel/DgaZwaDBXoh/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
-        image: ""
+        image: "sneaky.jpg"
         
       - title: RANGSX
         description: Project for RangsX
         href: "https://www.facebook.com/share/r/153u1amkEhK/"
-        image: ""
+        image: "rangsx.jpg"
 
       - title: Takumi Japanese Restaurant -Kikkoman Bangladesh
         description: Reel (60k views)
